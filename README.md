@@ -1,4 +1,4 @@
-# Heyyy, I'm Bola
+# Heyyy, I'm Bolad
 
 ### Full-Stack Software Engineer
 
