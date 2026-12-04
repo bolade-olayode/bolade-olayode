@@ -56,6 +56,6 @@ Currently exploring and building with **AI-powered applications, RAG pipelines, 
 
 ## Let's Connect
 
-I'm open to **senior engineering opportunities, technical collaborations, and interesting product challenges**.
+I'm open to **engineering opportunities, technical collaborations, and interesting product challenges**.
 
 [LinkedIn](https://linkedin.com/in/bolade-olayode) · [X](https://x.com/BoladeOlayode01) · [Email](mailto:olayodebolade963@gmail.com) · [Instagram](https://www.instagram.com/boladde01/)
