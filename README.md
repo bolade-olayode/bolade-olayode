@@ -1,4 +1,4 @@
-# Heyy, I'm Bolade Olayode
+# Heyy, I'm Olayode Bolade
 
 ### Full-Stack Software Engineer
 
