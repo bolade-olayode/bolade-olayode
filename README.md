@@ -1,6 +1,6 @@
 # Heyyy, I'm Bolade Olayode
 
-### Full-Stack Software Engineer
+### Full-Stack Software Engineer & Automation Engineer
 
 I'm a software engineer with **5 years of experience** designing, building, and maintaining production-grade web and mobile applications across Fintech, healthcare, fintech, logistics, e-commerce, and SaaS.
 
