@@ -1,4 +1,4 @@
-# Heyyy, I'm Boladde
+# Hello, I'm Boladde
 
 ### Full-Stack Software Engineer & Automation Engineer
 
