@@ -1,4 +1,4 @@
-# Heyy, I'm Boladde OLAY
+# Heyy, I'm Boladde OLA
 
 ### Full-Stack Software Engineer | Automation Engineer | A.I Product Engineer
 
